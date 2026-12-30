@@ -1,0 +1,12 @@
+{
+  "description": "knative-eventing jsonnet library",
+  "groups": "knative.dev",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/knative/eventing",
+    "assets": "eventing-crds.yaml",
+    "versionLimit": 4,
+    "versionPrefix": "knative-v",
+    "includeVersions": "^knative-v\\d+\\.\\d+\\.\\d+$"
+  }
+}
